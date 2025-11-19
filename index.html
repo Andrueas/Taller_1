@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller N° 1 - Desarrollo de Software V</title>
+    <link rel="stylesheet" href="estilo.css"> 
+</head>
+<body>
+    <header>
+        <h1>Mi Taller de Interacción Web</h1>
+        <nav id="navbar">
+            <button onclick="mostrarSeccion('problema1')">1. Parque de Diversión</button>
+            <button onclick="mostrarSeccion('problema2')">2. Categoría de Empleado</button>
+            <button onclick="mostrarSeccion('problema3')">3. Pendiente de Recta</button>
+            <button onclick="mostrarSeccion('problema4')">4. Estado del Clima</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="problema1" class="problema activo">
+            <h2>1. Costo de Entrada al Parque</h2>
+            <p>Ingresa la edad para calcular el costo de la entrada:</p>
+            <input type="number" id="edadEntrada" placeholder="Edad (años)">
+            <button id="btnCalcularCosto">Calcular Costo</button>
+            <p>Resultado: <span id="resultado1" class="resultado"></span></p>
+        </section>
+
+        <section id="problema2" class="problema" style="display:none;">
+            <h2>2. Categoría de Empleado por Código</h2>
+            <p>Ingresa el código de 3 cifras:</p>
+            <input type="text" id="codigoEmpleado" maxlength="3" placeholder="Ej: 123">
+            <button id="btnDeterminarCategoria">Determinar Categoría</button>
+            <p>Resultado: <span id="resultado2" class="resultado"></span></p>
+        </section>
+
+        <section id="problema3" class="problema" style="display:none;">
+            <h2>3. Cálculo de la Pendiente de una Recta</h2>
+            <p>Coordenadas (x1, y1) y (x2, y2):</p>
+            <input type="number" id="x1" placeholder="x1">
+            <input type="number" id="y1" placeholder="y1">
+            <input type="number" id="x2" placeholder="x2">
+            <input type="number" id="y2" placeholder="y2">
+            <button id="btnCalcularPendiente">Calcular Pendiente</button>
+            <p>Resultado (m): <span id="resultado3" class="resultado"></span></p>
+        </section>
+
+        <section id="problema4" class="problema" style="display:none;">
+            <h2>4. Estado del Clima</h2>
+            <p>Ingresa la Temperatura (°C) y la Humedad Relativa (%):</p>
+            <input type="number" id="temperaturaClima" placeholder="Temperatura (°C)">
+            <input type="number" id="humedadClima" placeholder="Humedad (%)">
+            <button id="btnDeterminarClima">Determinar Clima</button>
+            <p>Resultado: <span id="resultado4" class="resultado"></span></p>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
